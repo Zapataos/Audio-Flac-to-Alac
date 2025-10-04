@@ -1,0 +1,7 @@
+# Dependencias para el convertidor FLAC a ALAC
+# No se requieren librerías adicionales de Python ya que usamos FFmpeg
+# directamente a través de subprocess
+
+# Opcional: Para análisis de metadatos más avanzado
+# mutagen>=1.47.0
+# eyed3>=0.9.7
