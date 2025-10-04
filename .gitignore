@@ -31,11 +31,18 @@ env/
 *.log
 conversion.log
 
-# Audio files (opcional - descomenta si no quieres subir archivos de audio)
-# *.flac
-# *.m4a
-# *.mp3
-# *.wav
+# Audio files - No incluir archivos de música en el repositorio
+*.flac
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.wma
+
+# Carpetas de archivos de audio
+Archivos_Flac/
+Archivos_Alac/
 
 # Archivos temporales
 temp/
